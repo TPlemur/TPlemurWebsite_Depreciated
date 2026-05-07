@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="../StyleBlocks/imgHeader.css">
+    <link rel="stylesheet" href="../StyleBlocks/twoCol.css">
+    <link rel="stylesheet" href="../StyleBlocks/tabsForTwoCol.css">    
+    <link rel="stylesheet" href="../StyleBlocks/gamesList.css">
+
+    <style>
+        .work-list{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            grid-gap: 40px;
+            margin-top: 50px;
+        }
+        .process{
+            display: none;
+        }
+        .shown{
+            display: block;
+        }
+    </style>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../Assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../Assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../Assets/favicon/favicon-16x16.png">
+    <link rel="manifest" href="../Assets/favicon/site.webmanifest">
+
+    <script src="https://kit.fontawesome.com/bf513985fa.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- --------Header-------- -->
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="../Assets/mainPage/PonderousLogo.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a onClick="history.back()">Back</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <h1>Engineering Projects</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- --------projects------- -->
+    <div id="about">
+        <div class="container">
+            <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('grt','grtimg')">FIRST Robotics</p>
+                <p class="tab-links" onclick="opentab('table','tableimg')">Table</p>
+            </div>
+            <div class="row">
+                <div class="about-col-1">
+                    <div class="tab-contents active-tab" id="grt">
+                        <ul>
+                            <li><span>Team</span><br>I was part of team 192 (Gunn Robotics Team aka GRT)</li>
+                            <li><span>Student Run</span><br>We pride ouselves on being a student run organization. All design and fabrication for the robot is done in house by students. While the team does have mentors they are there for liabilty and advice only.</li>
+                            <li><span>Awards</span><br>The team won the 2017 North Arizona Regional</li>
+                            <li><span>My Work</span><br>For the 2017 robot I primarily worked on two systems:</li>
+                            <li><span>The Climber</span><br>While many teams had the idea of a velcro covered roller, we had one innovation that made ours significantly more reliable. We tied a slip knot in the strap so that the spool had a few winds before the weight of the robot was on it. We also spread this knowledge to a number of other teams to improve their reliablity as well.</li>
+                            <li><span>The Gear Box</span><br>This is one of the most effective uses of a prototype I've ever been involved in. I created a modular prototype that allowed us to find the exact limits of the angle at which the box mechinism could rest.</li>
+                            <li><span>Rookie Training</span><br>Being a student run organization, knowledge needs to be passed down between students. We spend most of the non competition season training the next generation of teammates.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="table">
+                        <ul>
+                            <li><span>Goal</span><br>The target product of this project was to create a folding table that required minimal action to deploy and pack up.</li>
+                            <li><span>Design</span><br>This mechinism relies on telescoping legs that fall out of the bottom, and then extend, but lock when the table is placed down on them. This mechinism is borrowed from click-pens.</li>
+                            <li><span>Fabrication</span><br>The hardest part of this project was fabricating the parts of the telescoping mechinism. The process we ended up using involved cuting the basic profile in arcylic sheet, heat forming the parts to be round, and then filing them to finial dimentions.</li>
+                            <li><span>Reflections</span><br>Conceptualy the main problem with the design is stability. A relitivly small bump can cause the legs to retract. The fabrication process was less than ideal, but could have easily been replaced with casting for a mass produced version. Overall an interesting concept, but few people care enough to save the few seconds required to manualy unfold table legs.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-col-2">
+                    <div class="tab-img active-img" id="grtimg">
+                        <img src="../Assets/engineer/frcClimb.jpg">
+                        <img src="../Assets/engineer/frcGear.jpg">
+                        <img src="../Assets/engineer/frcTrain.jpg">
+                    </div>
+                    <div class="tab-img" id="tableimg">
+                        <img src="../Assets/engineer/openTable.jpg">
+                        <img src="../Assets/engineer/closedTable.jpg">
+                    </div>
+                </div>
+            </div>
+            <div class="process" id="processShowHide">
+                <h1 class="sub-title">Process</h1>
+                <div class="work-list">
+                    <div class="work">
+                        <img src="../Assets/engineer/blueprints.jpg">
+                        <div class="layer">
+                            <h3>Blueprint</h3>
+                            <p>The origional design idea, drawing inspiration from click pens.</p>
+                        </div>
+                    </div>
+                    <div class="work">
+                        <img src="../Assets/engineer/tableCAD.png">
+                        <div class="layer">
+                            <h3>CAD</h3>
+                            <p>This CAD demonstrates just how much of a pain it will be to fabricate all of these parts by any method other than casting.</p>
+                        </div>
+                    </div>
+                    <div class="work">
+                        <img src="../Assets/engineer/tableMold.jpg">
+                        <div class="layer">
+                            <h3>Mold</h3>
+                            <p>The rounding mold had to be reinforced with wood, because the residual heat from the acrylic softened the pvc enough to cause problems.</p>
+                        </div>
+                    </div>
+                    <div class="work">
+                        <img src="../Assets/engineer/tableCrown.jpg">
+                        <div class="layer">
+                            <h3>Part</h3>
+                            <p>After bending the teeth had to be filed back into shape. The twisting from the heat forming left the top surfaces at the wrong angles.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        //script for switching between tabs in the about me section
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        var tabims = document.getElementsByClassName("tab-img");
+        function opentab(tabname,imgname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcont of tabcontents){
+                tabcont.classList.remove("active-tab");
+            }
+            for(imgcont of tabims){
+                imgcont.classList.remove("active-img");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+            document.getElementById(imgname).classList.add("active-img");
+            if(tabname == 'table'){
+                document.getElementById("processShowHide").classList.add("shown");
+            }
+            else{
+                document.getElementById("processShowHide").classList.remove("shown");
+            }
+        }
+    </script>
+
+</body>
+</html>
