@@ -70,6 +70,9 @@ body {
   flex-direction: column;
   gap: 12px;
 }
+.card.hidden-card {
+  display: none !important;
+}
 .card strong {
   display: block;
   font-size: 1.1rem;
@@ -111,6 +114,11 @@ body {
   font-weight: 600;
   margin-top: 18px;
 }
+.logo{
+  width: 64px;
+  height: 64px;
+}
+
 @media (max-width: 640px) {
   .hero, .text-panel, .card, .contact-list li { padding: 20px; }
 }
